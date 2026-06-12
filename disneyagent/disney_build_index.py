@@ -22,11 +22,14 @@ import dashscope
 # 导入HTTP状态码，用于判断API调用是否成功
 from http import HTTPStatus
 # 导入文本切分工具，用于把长文本切成小段
-from langchain.text_splitter import RecursiveCharacterTextSplitter
-
+from langchain_text_splitters import RecursiveCharacterTextSplitter
 # -------------------------- 2. 基础配置初始化 --------------------------
 # 加载.env文件中的环境变量（比如API密钥）
 load_dotenv()
+
+# 1. 准备一段文本
+text = "Python Poetry PyCharm Windows11 WordCloud Environment Package Dependency"
+
 
 # 配置日志输出格式
 logging.basicConfig(
